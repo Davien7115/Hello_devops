@@ -8,17 +8,15 @@ MarkDown file használata:
 
 
 
-# Hello DevOps App
+# Hello DevOps App buildelés
+Telepítedó a függőségeket:
+npm install
 
-Ez egy egyszerű Node.js + Express alkalmazás, ami HTTP-n elérhető és visszaad egy "Hello DevOps!" üzenetet.
+# App inditása
+node index.js
 
-## Követelmények
-- Node.js (LTS verzió)
-- npm (Node Package Manager)
-- Docker (opcionális, a konténerizáláshoz)
+sikeres indítás után ezt az üzenetlátod:
+Server running at http://localhost:8080
 
-## Telepítés és futtatás
-1. Klónozd a repót:
-   ```bash
-   git clone <repo-url>
-   cd hello-devops
+leállítás: Ctrl + c
+
