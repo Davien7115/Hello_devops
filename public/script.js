@@ -3,3 +3,4 @@ let SantaClaus = "In Hungary, Santa Claus is called Mikulás and he arrives on t
 
 document.getElementById("santa_fact").innerText = SantaClaus;
 document.getElementById("title").innerText = title;
+

@@ -71,3 +71,21 @@ p{
         text-align: justify;
         width: 80%;
     }
+
+a {
+  color: white;        
+  text-decoration: none; 
+}
+
+a:visited {
+  color: orange;        
+}
+
+a:hover {
+  color: green;       
+}
+
+a:active {
+  color: silver;        
+}
+
