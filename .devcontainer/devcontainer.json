@@ -1,0 +1,14 @@
+{
+  "name": "Hello DevOps Dev Container",
+  "dockerFile": "../Dockerfile",
+  "context": "..",
+  "appPort": [8080],
+  "postCreateCommand": "npm install",
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash"
+  },
+  "extensions": [
+    "dbaeumer.vscode-eslint",
+    "ms-azuretools.vscode-docker"
+  ]
+}
